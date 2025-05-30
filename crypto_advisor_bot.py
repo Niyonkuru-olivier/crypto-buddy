@@ -1,3 +1,5 @@
+import utils.transport
+import utils.session
 # crypto_advisor_bot.py
 
 # 👋 Intro message
